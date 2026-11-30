@@ -28,7 +28,6 @@ reorder, or prune at any time.
 
 ## Backlog
 
-- [P1] Apple TV 4K vs NVIDIA Shield: which premium box to buy — category: comparisons — intent: "apple tv vs nvidia shield" — both devices are reviewed on-site
 - [P1] No sound on your streaming device: HDMI & Atmos audio fixes — category: troubleshooting — intent: "streaming device no sound fix" — evergreen troubleshooting
 
 - [P2] Roku vs Google TV: which platform is right for you — category: comparisons — intent: "roku vs google tv" — link Roku + Chromecast/Google TV reviews
@@ -91,3 +90,6 @@ reorder, or prune at any time.
 
 - [P1] Update fox-buying-roku-what-it-means-2026: Fox completed its $22B acquisition of Roku on Nov 6, 2026 — months ahead of the original H1 2027 target the guide cites — Roku shares stopped trading on Nasdaq, Roku now sits inside a new "Fox Digital Platforms" division alongside Tubi, and founder Anthony Wood joined the Fox board; the existing guide's core premise ("nothing changes today, deal not expected to close until H1 2027") is now out of date — category: whats-new — intent: "fox roku deal closed" / "fox owns roku now" — verify final terms and any device-level changes at write-time
 - [P3] Xfinity's StreamSaver bundle (Peacock Premium + Netflix Standard with Ads + Apple TV+) is reportedly getting a price increase — category: cord-cutting — intent: "xfinity streamsaver price increase" — surfaced during November 2026 streaming-price research; distinct from streaming-bundles-worth-it-2026.md, which doesn't cover carrier/ISP-bundled streaming packages; verify the increase amount and effective date at write-time before publishing
+
+- [P3] Plex adds public reviews and user profiles: what changed and how to turn it off — category: whats-new — intent: "plex public reviews feature" / "plex profiles update" — surfaced via a November 2026 Engadget report; ties into the site's Plex/Jellyfin self-hosting coverage, but no existing guide covers this specific feature; verify rollout scope at write-time
+- [P3] Google TV Streamer 2nd-gen leak: built-in microphones and presence sensors — category: whats-new — intent: "google tv streamer 2nd gen" / "new google tv streamer leak" — reported via leaks in October–November 2026 roundups with no official Google confirmation or launch date; frame strictly as rumored/unconfirmed until Google announces it
