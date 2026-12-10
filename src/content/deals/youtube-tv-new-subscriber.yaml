@@ -1,11 +1,11 @@
 service: youtube-tv
 retailer: New subscribers
-price: 59.99
-wasPrice: 82.99
+price: 74.99
+wasPrice: 89.99
 period: month
-term: First 2 months
+term: First 4 months of the main YouTube TV plan
 url: "https://tv.youtube.com/welcome/"
-badge: Save $46
-expires: "2026-12-02"
-checked: "2026-11-19"
+badge: Save $60
+expires: "2027-02-28"
+checked: "2026-12-10"
 featured: true
